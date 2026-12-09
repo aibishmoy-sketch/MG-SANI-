@@ -23,7 +23,7 @@ const ROOT_DIR = __dirname;
 
 // ---------------------------------------------------------------
 // ADMIN SETTINGS
-// Render > Environment এ Key = FFX-PASS, Value = আপনার পাসওয়ার্ড
+// Render > Environment এ Key = FFX-PASS, Value = আপনার পাসওয়ার্ড &@BD71 SANI&@
 // (FFX_PASS নামেও কাজ করবে)
 // GitHub সেট না থাকলে ছবি ও সেটিংস লোকাল DATA_DIR এ (না দিলে ./data) সেভ হবে
 // ---------------------------------------------------------------
